@@ -63,10 +63,7 @@ NombreDelProyecto/
 │   ├── clap/             (cabecera de CLAP, versión 1.2.10)
 │   ├── vst3sdk/          (SDK de VST3, versión 3.8.1)
 │   └── build/            (carpeta de compilación, se crea sola)
-├── Binarios/
-├── Historial/
-├── Respaldos/
-└── Credenciales/
+└── Binarios/             (aquí quedan los archivos ya compilados)
 ```
 
 Si se clona el repositorio tal cual, conviene crear una carpeta contenedora, clonar

@@ -12,7 +12,6 @@ Autoría:
 - Sitio: https://alientostudio.com
 - Versión: 1.0.0
 - Formatos: VST3 y CLAP.
-- Identificador del fabricante: ALST.
 
 ## Los controles
 

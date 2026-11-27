@@ -5,6 +5,8 @@ agudos en un punto ajustable y da un control de ancho independiente a cada banda
 procesador de efecto, sin interfaz propia: usa la ventana genérica del host, así que los
 tres controles aparecen con nombre y valor como cualquier otro parámetro.
 
+![Studio Imager Turbo abierto en Ardour](recursos/StudioImagerTurbo.png)
+
 Autoría:
 
 - Creado por Israel Torres para Aliento Studio.
@@ -58,6 +60,7 @@ Si se trabaja con la estructura completa del proyecto, la distribución queda as
 ```
 NombreDelProyecto/
 ├── Codigo Fuente/        (aquí va el código, es lo único que está en el repositorio)
+│   └── recursos/         (imágenes que usa este README)
 ├── Dependencias/
 │   ├── clap/             (cabecera de CLAP, versión 1.2.10)
 │   ├── vst3sdk/          (SDK de VST3, versión 3.8.1)
@@ -137,6 +140,8 @@ macOS:
 En el host se agrega como efecto en la pista, desde el menú de plugins. Aparece con el
 nombre Studio Imager Turbo en la categoría de efectos. Al abrirlo se ven los tres
 controles. El valor se puede arrastrar o escribir a mano con doble clic sobre el número.
+La imagen del inicio muestra la ventana del plugin abierta en Ardour, con los tres
+controles en su valor neutro.
 
 Orden recomendado para empezar:
 
